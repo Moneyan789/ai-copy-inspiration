@@ -12,7 +12,7 @@
 > This is the **open-source showcase** of a full digital-human creation suite, focusing on the "AI viral-copy inspiration" capability.
 > The complete commercial edition (digital human / avatar cloning, voice cloning, video generation, membership, private deployment) — see "Commercial Edition" below.
 
-> ⚡ **Live Demo**: 👇 (fill in after deploy)
+> ⚡ **Live Demo**: https://Moneyan789.github.io/ai-copy-inspiration/
 
 <p align="center">
   <img src="public/opengraph.jpg" alt="AI copy inspiration generator preview" width="820" />

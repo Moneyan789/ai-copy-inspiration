@@ -12,7 +12,7 @@
 > 这是整套数字人创作工具的**开源演示门面**，聚焦展示「AI 爆款文案灵感」这一核心能力。
 > 完整商业版（数字人/形象克隆、声音克隆、视频生成、会员订阅、私有化部署）见文末「商业版」。
 
-> ⚡ **在线 Demo**：👇（部署后填入地址）
+> ⚡ **在线 Demo**：https://Moneyan789.github.io/ai-copy-inspiration/
 
 <p align="center">
   <img src="public/opengraph.jpg" alt="AI 文案灵感生成器效果图" width="820" />
