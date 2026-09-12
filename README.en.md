@@ -1,0 +1,56 @@
+# ✦ AI Short-Video Copy Inspiration Generator (Open Source Demo)
+
+A ready-to-run **AI inspiration generator for short-video voice-over scripts**. Pick an industry, hit generate, and get a complete hook + title + subtitle + body + call-to-action — all in plain copy.
+
+> This is the **open-source showcase** of a full digital-human creation suite, focusing on the "AI viral-copy inspiration" capability.
+> The complete commercial edition (digital human / avatar cloning, voice cloning, video generation, membership, private deployment) — see "Commercial Edition" below.
+
+## ✨ Features
+
+- 🎯 Simple: pick an industry → generate → usable copy inspiration
+- 🤖 AI-powered: plug any DeepSeek / OpenAI-compatible endpoint
+- ⚡ Zero-config: runs out of the box even without an API key (built-in sample fallback)
+- 🧩 Clean & standalone: a single page + one API route. No DB, no payments, no heavy deps
+
+## 🚀 Quick Start
+
+```bash
+npm install
+
+# optional: configure your model key
+cp .env.example .env.local   # fill COPY_AI_KEY (leave empty to use built-in samples)
+
+npm run dev
+# open http://localhost:3000
+```
+
+## ⚙️ Config
+
+| Variable | Required | Description |
+|----------|----------|-------------|
+| `COPY_AI_KEY` | No | Model API Key (DeepSeek/OpenAI compatible). Empty → sample fallback |
+| `COPY_AI_BASE_URL` | No | API base, default `https://api.deepseek.com` |
+| `COPY_AI_MODEL` | No | Model name, default `deepseek-chat` |
+
+## 📁 Structure
+
+```
+app/
+  page.tsx              # Demo UI
+  api/generate/route.ts # AI generation API (single file, reusable)
+```
+
+## 🧭 Commercial Edition
+
+The open-source edition showcases the "AI copy inspiration" capability. The full **digital-human creation suite** includes:
+
+- **AI Digital Human / Avatar Clone**: clone a digital avatar from a photo/video, batch voice-over videos
+- **Voice Clone**: clone a unique voice timbre for AI narration
+- **Complete Membership**: VIP/SVIP, credits, daily quotas, orders and payments
+- **Private Deployment**: full source-code license + server setup + support, ready to monetize
+
+For commercial licensing, private-deployment source code, or custom development, contact the author (see below / open an Issue).
+
+---
+
+MIT License — for learning and sharing only. Commercial use requires authorization.
