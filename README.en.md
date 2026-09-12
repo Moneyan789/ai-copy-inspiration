@@ -1,9 +1,22 @@
-# ✦ AI Short-Video Copy Inspiration Generator (Open Source Demo)
+# AI Short-Video Copy Inspiration Generator (Open Source Demo)
 
-A ready-to-run **AI inspiration generator for short-video voice-over scripts**. Pick an industry, hit generate, and get a complete hook + title + subtitle + body + call-to-action — all in plain copy.
+> 🎬 An AI tool that batch-produces **short-video voice-over copy** in open source: pick an industry → hit generate → get a complete hook + title + subtitle + body + call-to-action. Built for creators posting Douyin / Xiaohongshu / short-form voice-over content.
+
+<p align="center">
+  <img alt="License" src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" />
+  <img alt="Lang" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge" />
+  <img alt="Framework" src="https://img.shields.io/badge/Next.js-14-black?style=for-the-badge" />
+  <img alt="Model" src="https://img.shields.io/badge/DeepSeek__OpenAI-4F6EF7?style=for-the-badge" />
+</p>
 
 > This is the **open-source showcase** of a full digital-human creation suite, focusing on the "AI viral-copy inspiration" capability.
 > The complete commercial edition (digital human / avatar cloning, voice cloning, video generation, membership, private deployment) — see "Commercial Edition" below.
+
+> ⚡ **Live Demo**: 👇 (fill in after deploy)
+
+<p align="center">
+  <img src="public/opengraph.jpg" alt="AI copy inspiration generator preview" width="820" />
+</p>
 
 ## ✨ Features
 

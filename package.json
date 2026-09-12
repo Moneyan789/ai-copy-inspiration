@@ -1,7 +1,7 @@
 {
-  "name": "ai-inspiration-generator",
+  "name": "ai-copy-inspiration",
   "version": "1.0.0",
-  "description": "AI 短视频文案灵感生成器 - 开源演示版",
+  "description": "AI 短视频口播爆款文案灵感生成器 - 选择行业一键生成标题/正文/钩子/行动引导，支持 DeepSeek/OpenAI，开箱即用（开源演示版）",
   "private": true,
   "scripts": {
     "dev": "next dev",

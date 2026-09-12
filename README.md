@@ -1,9 +1,22 @@
-# ✦ AI 文案灵感生成器（开源演示版）
+# AI 文案灵感生成器 · 短视频口播爆款文案（开源演示版）
 
-一个开箱即用的 **AI 短视频口播文案灵感生成器**：填入行业，一键生成「主标题 + 副标题 + 正文 + 开头钩子 + 行动引导」完整口播灵感。
+> 🎬 一个用 AI 批量产出**短视频口播文案**的开源灵感工具：选行业 → 点生成 → 一次性得到「主标题 + 副标题 + 正文 + 开头钩子 + 行动引导」。面向做抖音 / 小红书 / 视频号口播的创作者，告别从零憋文案。
+
+<p align="center">
+  <img alt="License" src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" />
+  <img alt="Lang" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge" />
+  <img alt="Framework" src="https://img.shields.io/badge/Next.js-14-black?style=for-the-badge" />
+  <img alt="Model" src="https://img.shields.io/badge/DeepSeek__OpenAI-4F6EF7?style=for-the-badge" />
+</p>
 
 > 这是整套数字人创作工具的**开源演示门面**，聚焦展示「AI 爆款文案灵感」这一核心能力。
 > 完整商业版（数字人/形象克隆、声音克隆、视频生成、会员订阅、私有化部署）见文末「商业版」。
+
+> ⚡ **在线 Demo**：👇（部署后填入地址）
+
+<p align="center">
+  <img src="public/opengraph.jpg" alt="AI 文案灵感生成器效果图" width="820" />
+</p>
 
 ## ✨ 特性
 
