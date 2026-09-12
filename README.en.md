@@ -59,14 +59,25 @@ public/
 
 ## 🧭 Commercial Edition
 
-The open-source edition showcases the "AI copy inspiration" capability. The full **digital-human creation suite** includes:
+The open-source edition is just the tip of the iceberg. The **full commercial edition** turns this copy tool into a monetizable digital-human production system:
 
-- **AI Digital Human / Avatar Clone**: clone a digital avatar from a photo/video, batch voice-over videos
-- **Voice Clone**: clone a unique voice timbre for AI narration
-- **Complete Membership**: VIP/SVIP, credits, daily quotas, orders and payments
-- **Private Deployment**: full source-code license + server setup + support, ready to monetize
+<p align="center">
+  <img src="public/commercial.jpg" alt="Digital-human creation suite commercial capabilities" width="820" />
+</p>
 
-For commercial licensing, private-deployment source code, or custom development, contact the author (see below / open an Issue).
+- 🧍 **AI Digital Human / Avatar Clone**: clone a digital avatar from a photo/video, batch voice-over videos
+- 🗣 **Voice Clone**: clone a unique voice timbre for realistic AI narration
+- 🎞 **Batch Video Generation**: copy → persona → voice → video, one pipeline
+- 👑 **Complete Membership**: VIP/SVIP, credits, daily quotas, orders and payments
+- 🚀 **Private Deployment**: full source-code license + server setup + support, ready to monetize
+
+> **Quote / Demo / Private Deployment**: scan the QR to reach the author (note "Commercial")
+
+<p align="center">
+  <img src="public/contact-qr.png" alt="Contact author QR (Commercial)" width="240" />
+</p>
+
+> 📩 Or open an Issue / message directly — replies within 24h.
 
 ---
 
