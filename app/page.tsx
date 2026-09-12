@@ -4,6 +4,50 @@ import { useState } from 'react'
 
 const INDUSTRIES = ['短视频', '美食', '健身', '美业', '知识付费', '本地生活', '母婴', '情感']
 
+// 内置示例数据池（纯前端演示，无需服务端/Key）
+const SAMPLE_POOL = [
+  {
+    title: '你的用户才是最好的文案记者',
+    sub: '别闭门造车，把用户的提问变成你的选题',
+    body:
+      '很多人写...内容最怕没灵感。其实最好的灵感都藏在用户评论里——把差评、提问、好奇整理成选题，每一条都是一个真实需求。今天教你把用户的声音，变成源源不断的爆款方向。',
+    hook: '如果你也在为...没有灵感而发愁，先别急着硬编，换个思路就能每天有选题。',
+    ending: '这条方法论很值，先收藏，挑一个下手做。想听哪类的拆解，评论区见。',
+  },
+  {
+    title: '3 个公式，把平平无奇讲出干货感',
+    sub: '痛点 + 承诺 + 步骤，一个也不能少',
+    body:
+      '同一件事，会讲和不会讲，播放差 10 倍。用结构化的口播公式：先戳痛点，再给承诺，最后给可落地的 3 步。照着这个框架套进你的...业务，立刻就有专业感。',
+    hook: '你还在一句一句憋文案？这个结构被人用得烂熟，但 90% 的人没用对。',
+    ending: '把这条公式抄进备忘录，下次开拍直接用。值得点个赞再走。',
+  },
+  {
+    title: '同行都在做的 1 件事，你还不会',
+    sub: '用数据选题，而不是用感觉选题',
+    body:
+      '做...千万别再"我觉得这个会火"。去看搜索指数和评论区高频词，数据会说真话。把重复出现的问题做成内容，流量天花板完全不同。今天讲怎么用免费工具找到这些词。',
+    hook: '如果你做...内容播放忽高忽低，问题多半出在选题，而不是剪辑。',
+    ending: '想要这些选题工具清单的，评论区扣 1，下期直接出。',
+  },
+]
+
+function makeSamples(industry: string, count: number): Inspiration[] {
+  return Array.from({ length: count }, (_, i) => {
+    const s = SAMPLE_POOL[i % SAMPLE_POOL.length]
+    return {
+      id: `${Date.now()}-${i}`,
+      industry,
+      title: `${industry} 爆款口播：${s.title}`,
+      sub: s.sub,
+      body: s.body.replace('...', industry),
+      hook: s.hook.replace('...', industry),
+      ending: s.ending,
+      source: 'sample',
+    }
+  })
+}
+
 interface Inspiration {
   id: string
   industry: string
@@ -27,20 +71,9 @@ export default function Home() {
     setLoading(true)
     setError('')
     try {
-      const res = await fetch('/api/generate', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ industry, count }),
-      })
-      const json = await res.json()
-      if (!json.success) {
-        setError(json.message || '生成失败')
-        return
-      }
-      setItems(json.data || [])
-      setIsDemo(!!json.demo)
-    } catch (e) {
-      setError(e instanceof Error ? e.message : '网络错误')
+      await new Promise((r) => setTimeout(r, 450))
+      setItems(makeSamples(industry, count))
+      setIsDemo(true)
     } finally {
       setLoading(false)
     }
@@ -92,7 +125,7 @@ export default function Home() {
       </section>
 
       {isDemo && (
-        <p style={styles.demoNote}>⚠ 当前为内置示例数据（未配置 AI key）。在根目录 .env 配置 COPY_AI_KEY 即可接入真实模型。</p>
+        <p style={styles.demoNote}>♢ 当前为演示示例文案。商业版会接入真实 AI 模型，按所选行业实时生成完整口播文案。</p>
       )}
       {error && <p style={styles.error}>{error}</p>}
 
@@ -101,7 +134,7 @@ export default function Home() {
           <article key={it.id} style={styles.card}>
             <div style={styles.cardHead}>
               <span style={styles.badge}>{it.industry}</span>
-              <span style={styles.source}>{it.source === 'ai-web' ? 'AI 生成' : it.source === 'demo-fallback' ? '示例' : 'AI 生成'}</span>
+              <span style={styles.source}>{it.source === 'sample' ? '示例' : 'AI 生成'}</span>
             </div>
             <h3 style={styles.title}>{it.title}</h3>
             {it.sub && <p style={styles.sub2}>{it.sub}</p>}

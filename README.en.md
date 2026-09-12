@@ -21,36 +21,40 @@
 ## ✨ Features
 
 - 🎯 Simple: pick an industry → generate → usable copy inspiration
-- 🤖 AI-powered: plug any DeepSeek / OpenAI-compatible endpoint
-- ⚡ Zero-config: runs out of the box even without an API key (built-in sample fallback)
-- 🧩 Clean & standalone: a single page + one API route. No DB, no payments, no heavy deps
+- ✨ Pure front-end demo: built-in sample copy, no key, no server, click & play
+- 🚀 Static export: deploy to GitHub Pages / any static host in one step
+- 🧩 Clean & standalone: no DB, no payments, no heavy deps
+- 🤖 Real AI lives in the commercial edition (see below)
 
 ## 🚀 Quick Start
 
 ```bash
 npm install
-
-# optional: configure your model key
-cp .env.example .env.local   # fill COPY_AI_KEY (leave empty to use built-in samples)
-
 npm run dev
 # open http://localhost:3000
 ```
 
-## ⚙️ Config
+Build a static site (for GitHub Pages or any static host):
 
-| Variable | Required | Description |
-|----------|----------|-------------|
-| `COPY_AI_KEY` | No | Model API Key (DeepSeek/OpenAI compatible). Empty → sample fallback |
-| `COPY_AI_BASE_URL` | No | API base, default `https://api.deepseek.com` |
-| `COPY_AI_MODEL` | No | Model name, default `deepseek-chat` |
+```bash
+npm run build   # outputs the out/ directory
+```
+
+> This is a pure front-end demo — UI and interactions are fully playable, with sample copy.
+> Connecting a real AI model and generating by industry is a commercial feature (see below).
 
 ## 📁 Structure
 
 ```
 app/
-  page.tsx              # Demo UI
-  api/generate/route.ts # AI generation API (single file, reusable)
+  page.tsx       # Demo UI (built-in sample copy, single file)
+  layout.tsx     # Root layout & SEO metadata
+  globals.css    # Global styles
+public/
+  opengraph.jpg  # Repo / social cover image
+.github/
+  workflows/     # GitHub Pages auto-deploy
+  ISSUE_TEMPLATE/  # Bug / feature request templates
 ```
 
 ## 🧭 Commercial Edition
